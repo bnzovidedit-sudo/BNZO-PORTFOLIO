@@ -137,7 +137,7 @@
       err.textContent = ''; return true;
     };
     wa.addEventListener('click', e => { if (check(e)) wa.href = 'https://wa.me/34656913425?text=' + encodeURIComponent(texto()); });
-    mail.addEventListener('click', e => { if (check(e)) mail.href = 'mailto:esteban@bnzoedit.online?subject=' + encodeURIComponent('Edición para ' + val('canal')) + '&body=' + encodeURIComponent(texto()); });
+    mail.addEventListener('click', e => { if (check(e)) mail.href = 'mailto:bnzovidedit@gmail.com?subject=' + encodeURIComponent('Edición para ' + val('canal')) + '&body=' + encodeURIComponent(texto()); });
     form.addEventListener('submit', e => e.preventDefault());
   }
 })();
