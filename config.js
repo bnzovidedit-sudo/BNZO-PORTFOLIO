@@ -5,7 +5,7 @@ window.PORTFOLIO_CONFIG = {
   name: 'Esteban Bonet',
   alias: 'BNZOEDIT',
   role: 'Editor y postproductor de vídeo',
-  email: 'esteban@bnzoedit.online',
+  email: 'bnzovidedit@gmail.com',
   location: 'Mallorca',
   whatsapp: '34656913425', // Número en formato internacional, sin + ni espacios.
   whatsappMessage: 'Hola Esteban, vi tu web y me gustaría reservar 15 minutos para hablar de un proyecto de vídeo.',
