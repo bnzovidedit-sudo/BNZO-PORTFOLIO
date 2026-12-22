@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Capa · Peluquería de caballeros en Palma</title>
+<meta name="description" content="La Capa es una peluquería de caballeros en Palma. Elige qué te haces, mira lo que cuesta y pide hora por WhatsApp.">
+<meta name="theme-color" content="#161c1a">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/lacapa/assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="/lacapa/assets/fonts/onest-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/lacapa/js-on.js"></script>
+<link rel="stylesheet" href="/lacapa/web.css">
+
+</head>
+<body>
+<a class="saltar" href="#cita">Ir a servicios y cita</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio">La Capa</a>
+  <nav aria-label="Principal">
+    <a href="#cita">Servicios y precios</a>
+    <a href="#dudas">Dudas</a>
+    <a href="#contacto">Horario</a>
+  </nav>
+  <a class="aviso" href="#pie">Marca de demostración</a>
+</header>
+
+<main>
+<div class="tablero">
+  <div class="escena" data-escena>
+    <video data-v="tijera" src="/lacapa/assets/v/tijera.mp4" poster="/lacapa/assets/v/tijera.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video data-v="maquina" src="/lacapa/assets/v/maquina.mp4" poster="/lacapa/assets/v/maquina.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video data-v="completo" src="/lacapa/assets/v/completo.mp4" poster="/lacapa/assets/v/completo.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video data-v="barba" src="/lacapa/assets/v/barba.mp4" poster="/lacapa/assets/v/barba.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video data-v="toalla" src="/lacapa/assets/v/toalla.mp4" poster="/lacapa/assets/v/toalla.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <video data-v="salon" src="/lacapa/assets/v/salon.mp4" poster="/lacapa/assets/v/salon.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <p class="escena-pie" data-escena-pie aria-hidden="true"></p>
+  </div>
+
+  <div class="columna">
+    <section class="portada" id="inicio">
+      <div class="rayas" aria-hidden="true"></div>
+      <div class="portada-txt">
+        <h1 class="mascara"><span class="ln"><span>Te ponemos</span></span> <span class="ln"><span>la capa</span></span></h1>
+        <p>La Capa es una peluquería de caballeros en Palma. Elige qué te haces, mira lo que cuesta y pide hora por WhatsApp.</p>
+        <a class="boton" href="#cita">Pedir cita</a>
+      </div>
+      <p class="estado" data-estado>Mira el horario más abajo</p>
+    </section>
+
+    <section class="cita" id="cita">
+      <h2 data-entra>¿Qué te hacemos?</h2>
+      <form data-cita novalidate>
+      <fieldset class="lista" data-entra>
+        <legend class="oculto">Servicio</legend>
+        <label class="fila">
+          <input type="radio" name="servicio" value="corte" checked>
+          <img src="/lacapa/assets/v/tijera.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Corte</b><span>A tijera o a máquina, con lavado y peinado.</span></span>
+          <span class="fila-num"><b>16 €</b><span>30 min</span></span>
+        </label>
+        <label class="fila">
+          <input type="radio" name="servicio" value="degradado">
+          <img src="/lacapa/assets/v/maquina.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Degradado</b><span>Máquina por capas y contornos a navaja.</span></span>
+          <span class="fila-num"><b>18 €</b><span>40 min</span></span>
+        </label>
+        <label class="fila">
+          <input type="radio" name="servicio" value="completo">
+          <img src="/lacapa/assets/v/completo.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Corte y barba</b><span>Todo en la misma visita, de la nuca al bigote.</span></span>
+          <span class="fila-num"><b>26 €</b><span>1 h</span></span>
+        </label>
+        <label class="fila">
+          <input type="radio" name="servicio" value="barba">
+          <img src="/lacapa/assets/v/barba.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Arreglo de barba</b><span>Largo, forma y perfilado, con aceite al final.</span></span>
+          <span class="fila-num"><b>12 €</b><span>20 min</span></span>
+        </label>
+        <label class="fila">
+          <input type="radio" name="servicio" value="afeitado">
+          <img src="/lacapa/assets/v/toalla.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Afeitado con toalla</b><span>Toalla caliente, navaja y bálsamo.</span></span>
+          <span class="fila-num"><b>18 €</b><span>30 min</span></span>
+        </label>
+        <label class="fila">
+          <input type="radio" name="servicio" value="peques">
+          <img src="/lacapa/assets/v/salon.jpg" width="720" height="1280" alt="" loading="lazy">
+          <span class="fila-que"><b>Corte infantil</b><span>Hasta 12 años, sin prisa.</span></span>
+          <span class="fila-num"><b>13 €</b><span>30 min</span></span>
+        </label>
+      </fieldset>
+
+      <fieldset class="extras" data-entra>
+        <legend>¿Añadimos algo?</legend>
+        <div>
+        <label class="extra"><input type="checkbox" name="extra" value="cejas"><span><b>Cejas</b> +5 €</span></label>
+        <label class="extra"><input type="checkbox" name="extra" value="canas"><span><b>Disimular canas</b> +15 €</span></label>
+        <label class="extra"><input type="checkbox" name="extra" value="tratamiento"><span><b>Tratamiento capilar</b> +10 €</span></label>
+        </div>
+      </fieldset>
+
+      <div class="solo-js">
+        <fieldset class="dias" data-entra>
+          <legend>¿Qué día te va bien?</legend>
+          <div data-dias></div>
+        </fieldset>
+        <fieldset class="horas" data-entra>
+          <legend id="titulo-horas" tabindex="-1">¿A qué hora?</legend>
+          <div data-horas></div>
+        </fieldset>
+        <p class="nombre" data-entra><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="given-name" maxlength="40"></p>
+      </div>
+      </form>
+
+      <div class="resumen" data-entra>
+        <div class="rayas" aria-hidden="true"></div>
+        <div class="resumen-cuerpo">
+          <h3>Tu cita</h3>
+          <p class="resumen-que" data-r-que>Elige arriba y escríbenos.</p>
+          <p class="resumen-num"><b data-r-precio></b> <span data-r-min></span></p>
+          <p class="resumen-cuando" data-r-cuando aria-live="polite"></p>
+          <a class="boton claro" data-enviar href="https://wa.me/" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          <button class="copiar" type="button" data-copiar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span role="status">Copiar el mensaje</span></button>
+          <p class="nota">Se abre tu WhatsApp con el mensaje escrito. Lo envías tú y te confirmamos la hora. Esta página no guarda tus datos.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<section class="proceso" id="como">
+  <h2 data-entra>Lo que pasa bajo la capa</h2>
+  <div class="proceso-fila">
+    <figure class="p1" data-entra>
+      <video data-bucle src="/lacapa/assets/v/silla.mp4" poster="/lacapa/assets/v/silla.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="Un peluquero con sombrero repasa el corte de un cliente con el peine"></video>
+      <figcaption><b>Primero hablamos.</b> Qué quieres, cuánto te peinas y cada cuánto piensas volver.</figcaption>
+    </figure>
+    <figure class="p2" data-entra>
+      <img src="/lacapa/assets/v/herramientas.jpg" width="720" height="1280" loading="lazy" alt="Un peluquero con chaleco lleva tijeras y peines en el cinturón y una capa rayada en el brazo">
+      <figcaption><b>Luego, manos.</b> Una sola persona te atiende de principio a fin.</figcaption>
+    </figure>
+    <figure class="p3" data-entra>
+      <img src="/lacapa/assets/v/salon.jpg" width="720" height="1280" loading="lazy" alt="Un cliente con capa rayada frente a un espejo rodeado de bombillas">
+      <figcaption><b>Y el espejo.</b> Te enseñamos la nuca. Si falta un repaso, se da antes de quitarte la capa.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="opiniones" id="opiniones">
+  <h2 data-entra>Lo que dicen los clientes</h2>
+  <div data-entra>
+      <p class="grande">Este sitio es para las tuyas: tres reseñas reales de Google, con el nombre de quien las escribió y un enlace para leer el resto.</p>
+      <p>No hay ninguna escrita porque La Capa no existe. En tu web solo salen opiniones de verdad.</p>
+  </div>
+</section>
+
+<section class="dudas" id="dudas">
+  <h2 data-entra>Antes de venir</h2>
+  <div class="dudas-txt" data-entra>
+      <p><b>¿Puedo ir sin cita?</b> Sí. Si hay una silla libre, te sientas. Con cita no esperas.</p>
+      <p><b>¿Y si no sé qué corte quiero?</b> Trae una foto o cuéntanos cómo te peinas por la mañana. Lo decidimos antes de empezar.</p>
+      <p><b>¿Cómo sé que mi cita está confirmada?</b> Cuando te contestamos al WhatsApp. Hasta entonces es una petición.</p>
+      <p><b>¿Puedo cambiar la hora?</b> Sí, en la misma conversación. Avísanos en cuanto lo sepas.</p>
+      <p><b>¿Cómo se paga?</b> Tarjeta, efectivo o Bizum, al terminar.</p>
+      <p><b>¿Cortáis a niños?</b> Sí, hasta los 12 años tienen su propio precio.</p>
+      <p><b>¿El precio puede subir al llegar?</b> No. Si hace falta algo más, te lo decimos antes de hacerlo.</p>
+      <p><b>¿Se puede entrar con silla de ruedas?</b> Aquí explicas cómo es la entrada: si hay escalón y cuánto mide la puerta.</p>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="contacto-foto" data-entra><img src="/lacapa/assets/v/toalla.jpg" width="720" height="1280" loading="lazy" alt="Un peluquero perfila la barba de un cliente recostado en la silla"></div>
+  <div class="contacto-txt">
+    <h2 data-entra>Horario y dirección</h2>
+    <table data-entra>
+      <caption class="oculto">Horario de la semana</caption>
+      <tbody>
+        <tr data-dia="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+        <tr data-dia="2"><th scope="row">Martes</th><td><span>09:30 a 13:30</span> <span>16:00 a 20:00</span></td></tr>
+        <tr data-dia="3"><th scope="row">Miércoles</th><td><span>09:30 a 13:30</span> <span>16:00 a 20:00</span></td></tr>
+        <tr data-dia="4"><th scope="row">Jueves</th><td><span>09:30 a 13:30</span> <span>16:00 a 20:00</span></td></tr>
+        <tr data-dia="5"><th scope="row">Viernes</th><td><span>09:30 a 13:30</span> <span>16:00 a 20:00</span></td></tr>
+        <tr data-dia="6"><th scope="row">Sábado</th><td><span>09:00 a 14:00</span></td></tr>
+        <tr data-dia="0"><th scope="row">Domingo</th><td>Cerrado</td></tr>
+      </tbody>
+    </table>
+    <div class="donde" data-entra>
+      <p class="grande">Tu calle y tu número, Palma</p>
+      <p>Aquí va cómo llegar: la parada más cercana, dónde aparcar y si el local tiene escalón.</p>
+      <p class="acciones"><a class="boton claro" href="https://www.google.com/maps/search/?api=1&amp;query=Palma+de+Mallorca" target="_blank" rel="noopener">Cómo llegar</a> <a class="boton tono" href="#contacto" data-llamar>Llamar</a></p>
+      <p class="nota" data-llamar-nota role="status"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="pie">
+  <div class="rayas" aria-hidden="true"></div>
+  <p class="pie-nombre">La Capa</p>
+  <div class="pie-txt"><p>Marca de demostración creada por <a href="https://www.bnzoedit.online/">Bnzo</a>. La peluquería, los precios y los horarios son de ejemplo.</p><p>Vídeo: cottonbro studio, en Pexels.</p></div>
+</footer>
+
+<div class="fija" data-fija>
+  <img data-f-img src="/lacapa/assets/v/tijera.jpg" width="720" height="1280" alt="">
+  <p><b data-f-que></b> <span data-f-num></span></p>
+  <a class="boton claro" href="#cita" data-f-ir>Pedir cita</a>
+</div>
+
+<script src="/lacapa/datos.js"></script>
+<script src="/lacapa/web.js"></script>
+</body>
+</html>
